@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReturnRight for WooCommerce — Returns that don't end at your return window</title>
+<meta name="description" content="Guest and partial returns for WooCommerce, plus a rights check (manufacturer warranty and card benefits) for requests that arrive after your return window. Founding price $99/year, charged only at launch.">
+<style>
+  :root { --ink:#1a2332; --mut:#5a6a82; --acc:#0f6fde; --bg:#f7f9fc; --card:#fff; --line:#dde5ef; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.65; }
+  .wrap { max-width:760px; margin:0 auto; padding:0 20px 64px; }
+  header { padding:56px 0 8px; }
+  .brand { font-weight:700; font-size:15px; letter-spacing:.04em; color:var(--acc); text-transform:uppercase; }
+  h1 { font-size:36px; line-height:1.25; margin:10px 0 6px; }
+  .sub { font-size:19px; color:var(--mut); margin:0 0 8px; }
+  h2 { font-size:22px; margin:38px 0 10px; }
+  p, li { font-size:16.5px; }
+  .scene { background:var(--card); border:1px solid var(--line); border-left:4px solid var(--acc); border-radius:8px; padding:18px 22px; margin-top:22px; }
+  ul { padding-left:22px; }
+  li { margin:8px 0; }
+  .price { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:18px 22px; }
+  .price strong { font-size:20px; }
+  .cta { display:inline-block; background:var(--acc); color:#fff; text-decoration:none; font-weight:700; padding:14px 28px; border-radius:8px; font-size:17px; margin-top:14px; }
+  .cta:hover { opacity:.9; }
+  .note { color:var(--mut); font-size:14.5px; }
+  footer { border-top:1px solid var(--line); margin-top:48px; padding-top:18px; color:var(--mut); font-size:14px; }
+  a { color:var(--acc); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">ReturnRight for WooCommerce</div>
+    <h1>Returns that don't end at your return window.</h1>
+    <p class="sub">Guest and partial returns, plus a check of the rights your customers still have after your window closes.</p>
+  </header>
+
+  <div class="scene">
+    <p><strong>The problem, in one scene.</strong></p>
+    <p>A customer bought a kettle from your store five months ago. It stopped heating.
+    Your return window is 30 days, so the request lands in your inbox as a problem: refund out of policy, or say no and lose the customer?</p>
+    <p>What neither of you sees: the kettle is still under its 1-year manufacturer warranty — and if the customer paid by card, a card benefit may cover the repair too.
+    Today, almost every WooCommerce store handles this by email, one case at a time.</p>
+  </div>
+
+  <h2>What ReturnRight does (version 1)</h2>
+  <ul>
+    <li><strong>Guest returns, without an account.</strong> Customers who checked out as guests can open a return request with their order number and email — no login, no "please create an account first."</li>
+    <li><strong>Partial returns.</strong> Customers pick the exact items and quantities from an order, instead of an all-or-nothing refund.</li>
+    <li><strong>A rights check after your window closes.</strong> When a request arrives after your return window, ReturnRight checks the manufacturer's warranty and the customer's card benefits (purchase protection and extended warranty) against verified terms — and shows the result with its source, so you can route the customer to a warranty claim instead of a refund or a dead end.</li>
+    <li><strong>Claim documents, generated.</strong> The customer gets a ready-to-file claim pack: what to claim, where, by when, and which documents to attach.</li>
+  </ul>
+
+  <h2>What it does not do</h2>
+  <ul>
+    <li>No shipping labels and no exchange/wallet features in version 1. We would rather ship a narrow tool that works.</li>
+    <li>It never promises that a claim will be approved. It shows possibilities with their sources and deadlines; the manufacturer or card issuer decides.</li>
+  </ul>
+
+  <h2>How the rights check works</h2>
+  <ul>
+    <li>The customer enters their order and what happened (broke, damaged, stolen, or just a return).</li>
+    <li>ReturnRight compares the purchase date and payment card against your return policy, the manufacturer's warranty term, and verified card benefit terms.</li>
+    <li>The customer sees one clear result card — what is still possible, until when, and what to do next — and you see the case in your WordPress admin, not in your inbox.</li>
+  </ul>
+
+  <h2>Price</h2>
+  <div class="price">
+    <p><strong>Founding price: $99/year</strong>, locked for your first year.<br>
+    Charged only when the plugin launches. If we don't launch, you are charged nothing — the form below is a commitment of intent, not a payment.<br>
+    The regular price after the founding period is planned at $149/year.</p>
+  </div>
+
+  <h2>Founding stores</h2>
+  <p>We are building this only if stores actually want it. We are looking for 10 WooCommerce stores that sell durable goods (appliances, electronics, tools, furniture) to confirm intent before we build.</p>
+  <p>If that is you, the form takes about two minutes:</p>
+  <p><a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSdYevl50o3VwEYJbc7dwaTuB2EzmTu-qmPIGd9nCPOzXs_CfQ/viewform" target="_blank" rel="noopener">Count me in</a></p>
+  <p class="note">The form asks for your store URL and email, what you mainly sell, and two confirmations: that you have seen the price and feature list, and that you intend to install and pay if it launches with them.</p>
+
+  <h2>FAQ</h2>
+  <p><strong>When does it launch?</strong> We decide whether to build after this founding check. Stores on this list hear the decision first, either way.</p>
+  <p><strong>What if I change my mind?</strong> The form is intent, not a contract. You can ignore the launch email and nothing happens.</p>
+  <p><strong>Which cards and brands does the rights check cover?</strong> Coverage starts with major US card benefit programs and manufacturer warranties for common durable-goods brands, using terms verified against the official benefit documents. The coverage list is shown inside the product, and anything not verified is shown as "not covered yet" — never guessed.</p>
+  <p><strong>Do you see my customers' data?</strong> Return requests live in your own WordPress site. We do not receive your order data.</p>
+  <p><strong>Who is behind this?</strong> ReturnRight is built by globe Entertainment, a small independent software business. Support is handled with AI assistance and human review for exceptions.</p>
+
+  <footer>
+    globe Entertainment — Contact: <a href="mailto:returns@globe-ent.com">returns@globe-ent.com</a><br>
+    This page describes a product in validation. Features and price are the plan we are testing, and may change based on what stores tell us.
+  </footer>
+</div>
+</body>
+</html>
